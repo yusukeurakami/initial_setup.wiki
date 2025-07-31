@@ -13,5 +13,5 @@ git branch --merged|egrep -v '\*|develop|main|master'|xargs git branch -d
 useful docker commands
 ```bash
 # Delete the dangling images
-docker rmi $(sudo docker images -f "dangling=true" -q)
+docker rmi $(docker images -f "dangling=true" -q)
 ```
