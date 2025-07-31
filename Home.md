@@ -9,3 +9,9 @@ git branch --remotes --merged | grep -v "origin/master" | sed -E 's/  origin\/(.
 # Delete the merged branches in the local other than the develop/main/master
 git branch --merged|egrep -v '\*|develop|main|master'|xargs git branch -d
 ```
+
+useful docker commands
+```bash
+# Delete the dangling images
+docker rmi $(sudo docker images -f "dangling=true" -q)
+```
